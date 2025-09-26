@@ -1,0 +1,20 @@
+@use "../abstracts" as *;
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  height: 72px;
+  @include respond(small, min) {
+    height: 96px;
+    padding: 40px 64px 17px 64px;
+  }
+  @include respond(xl, min) {
+    padding: 0 32px;
+    max-width: 1224px;
+    width: 100%;
+    margin: 0 auto;
+    padding-top: 83px;
+  }
+}

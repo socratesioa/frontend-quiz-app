@@ -1,0 +1,32 @@
+@use "../abstracts" as *;
+
+.progress-bar-container {
+  width: 100%;
+  height: 16px;
+  background-color: $clr-white;
+  border-radius: 999px;
+  margin-top: 24px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 0 4px;
+  @include respond(small, min) {
+    margin-top: 40px;
+  }
+  @include respond(xl, min) {
+    margin-top: auto;
+    margin-bottom: 119px;
+  }
+}
+
+.dark-mode .progress-bar-container {
+  background-color: $clr-dm-container-bg;
+}
+
+.progress-fill {
+  height: 8px;
+  background-color: $clr-submit-button-default;
+  border-radius: 104px;
+  width: 0;
+  transition: width 0.3s ease;
+}

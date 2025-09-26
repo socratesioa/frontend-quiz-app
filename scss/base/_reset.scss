@@ -1,0 +1,71 @@
+@use "../abstracts" as *;
+@use "../base/typography" as typo;
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: $clr-lm-body-bg;
+}
+
+.dark-mode body {
+  background-color: $clr-dm-body-bg;
+}
+
+.site-wrapper {
+  max-width: 1440px;
+  margin: 0 auto;
+  background-image: url("../images/pattern-background-mobile-light.svg");
+  background-repeat: no-repeat;
+  min-height: 100dvh;
+  @include respond(small, min) {
+    background-image: url("../images/pattern-background-tablet-light.svg");
+  }
+  @include respond(xl, min) {
+    background-image: url("../images/pattern-background-desktop-light.svg");
+  }
+}
+
+.dark-mode .site-wrapper {
+  background-image: url("../images/pattern-background-mobile-dark.svg");
+  @include respond(small, min) {
+    background-image: url("../images/pattern-background-tablet-dark.svg");
+  }
+  @include respond(xl, min) {
+    background-image: url("../images/pattern-background-desktop-dark.svg");
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield; /* Firefox */
+  -webkit-appearance: none; /* Safari/Chrome */
+  appearance: textfield; /* Standard */
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}

@@ -1,0 +1,191 @@
+@use "../abstracts" as *;
+
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+
+$font-body: "Rubik", sans-serif;
+
+$text-preset-1: (
+  family: $font-body,
+  size: 144px,
+  lineHeight: 1,
+  letterSpacing: 0,
+  weight: 500,
+);
+
+$text-preset-2: (
+  family: $font-body,
+  size: 64px,
+  lineHeight: 1,
+  letterSpacing: 0,
+  weight: 300,
+);
+
+$text-preset-3: (
+  family: $font-body,
+  size: 36px,
+  lineHeight: 1.2,
+  letterSpacing: 0,
+  weight: 500,
+);
+
+$text-preset-4: (
+  family: $font-body,
+  size: 28px,
+  lineHeight: 1,
+  letterSpacing: 0,
+  weight: 500,
+);
+
+$text-preset-5-medium: (
+  family: $font-body,
+  size: 24px,
+  lineHeight: 1.5,
+  letterSpacing: 0,
+  weight: 500,
+);
+
+$text-preset-5-regular: (
+  family: $font-body,
+  size: 24px,
+  lineHeight: 1.5,
+  letterSpacing: 0,
+  weight: 400,
+);
+
+$text-preset-6-italic: (
+  family: $font-body,
+  size: 20px,
+  lineHeight: 1.5,
+  letterSpacing: 0,
+  weight: 400,
+);
+
+$text-preset-1-mobile: (
+  family: $font-body,
+  size: 88px,
+  lineHeight: 1,
+  letterSpacing: 0,
+  weight: 500,
+);
+
+$text-preset-2-mobile: (
+  family: $font-body,
+  size: 40px,
+  lineHeight: 1,
+  letterSpacing: 0,
+  weight: 300,
+);
+
+$text-preset-3-mobile: (
+  family: $font-body,
+  size: 20px,
+  lineHeight: 1.2,
+  letterSpacing: 0,
+  weight: 500,
+);
+
+$text-preset-4-mobile: (
+  family: $font-body,
+  size: 18px,
+  lineHeight: 1,
+  letterSpacing: 0,
+  weight: 500,
+);
+
+$text-preset-5-mobile: (
+  family: $font-body,
+  size: 14px,
+  lineHeight: 1.5,
+  letterSpacing: 0,
+  weight: 400,
+);
+
+h1 {
+  @include text-preset($text-preset-2-mobile);
+  @include respond(small, min) {
+    @include text-preset($text-preset-2);
+  }
+}
+
+.dark-mode h1 {
+  color: $clr-dm-body-text-dark;
+}
+
+h1 span {
+  display: block;
+  font-weight: 500;
+}
+
+header h1 {
+  @include text-preset($text-preset-4-mobile);
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  @include respond(small, min) {
+    @include text-preset($text-preset-4);
+    gap: 24px;
+  }
+}
+
+h2 {
+  @include text-preset($text-preset-2-mobile);
+  @include respond(small, min) {
+    @include text-preset($text-preset-2);
+  }
+}
+
+h2 span {
+  @include text-preset($text-preset-2-mobile);
+  font-weight: 500;
+  display: block;
+  @include respond(small, min) {
+    @include text-preset($text-preset-2);
+    font-weight: 500;
+  }
+}
+
+h3 {
+  @include text-preset($text-preset-4-mobile);
+  color: $clr-lm-body-text-dark;
+  @include respond(small, min) {
+    @include text-preset($text-preset-4);
+  }
+}
+
+.dark-mode h3 {
+  color: $clr-dm-body-text-dark;
+}
+
+body {
+  font-family: $font-body;
+  color: $clr-lm-body-text-dark;
+}
+
+.dark-mode body {
+  color: $clr-dm-body-text-dark;
+}
+
+#result {
+  @include text-preset($text-preset-1-mobile);
+  color: $clr-lm-body-text-dark;
+  @include respond(small, min) {
+    @include text-preset($text-preset-1);
+    margin-top: 24px;
+  }
+}
+
+.dark-mode #result {
+  color: $clr-dm-body-text-dark;
+}
+
+#number-of-questions {
+  @include text-preset($text-preset-4-mobile);
+  color: $clr-lm-body-text-light;
+  @include respond(small, min) {
+    @include text-preset($text-preset-5-medium);
+  }
+}
+
+.dark-mode #number-of-questions {
+  color: $clr-dm-body-text-light;
+}

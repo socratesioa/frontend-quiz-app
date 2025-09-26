@@ -1,0 +1,175 @@
+@use "../abstracts" as *;
+@use "../base/typography" as typo;
+
+.quiz-list {
+  list-style: none;
+  display: grid;
+  gap: 16px;
+}
+
+.quiz-list button {
+  width: 100%;
+  display: flex;
+  gap: 16px;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 16px;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  background-color: $clr-lm-container-bg;
+  box-shadow: $box-shadow-lm;
+  cursor: pointer;
+  @include text-preset(typo.$text-preset-4-mobile);
+  color: $clr-lm-body-text-dark;
+  @include respond(small, min) {
+    border-radius: 24px;
+    gap: 24px;
+    @include text-preset(typo.$text-preset-4);
+  }
+}
+
+.quiz-list button:focus-visible {
+  outline-offset: 4px;
+  outline: 2px solid $clr-submit-button-default;
+}
+
+.dark-mode .quiz-list button {
+  background-color: $clr-dm-container-bg;
+  box-shadow: $box-shadow-dm;
+  color: $clr-dm-body-text-dark;
+}
+
+.quiz-list button:hover {
+  box-shadow: inset 0 0 0 3px $clr-submit-button-default;
+}
+
+#restart,
+form button {
+  background-color: $clr-submit-button-default;
+  width: 100%;
+  height: 56px;
+  border: none;
+  outline: none;
+  @include text-preset(typo.$text-preset-4-mobile);
+  color: $clr-submit-button-text;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: $box-shadow-lm;
+  @include respond(small, min) {
+    height: 92px;
+    @include text-preset(typo.$text-preset-4);
+  }
+}
+
+form button:hover,
+#restart:hover {
+  opacity: 0.5;
+}
+
+#restart:focus-visible,
+form button:focus-visible {
+  outline-offset: 4px;
+  outline: 2px solid $clr-submit-button-default;
+}
+
+.icon-wrapper {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}
+
+.quiz-0 {
+  background-color: $clr-html;
+}
+
+.quiz-1 {
+  background-color: $clr-css;
+}
+
+.quiz-2 {
+  background-color: $clr-javascript;
+}
+
+.quiz-3 {
+  background-color: $clr-accessibility;
+}
+
+.mode-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  @include respond(small, min) {
+    gap: 16px;
+  }
+}
+
+input#modeSwitch:focus-visible + .toggle {
+  outline: 2px solid $clr-submit-button-default;
+  outline-offset: 2px;
+}
+
+.switch {
+  display: inline-block;
+  width: 32px;
+  height: 20px;
+  position: relative;
+  @include respond(small, min) {
+    width: 48px;
+    height: 28px;
+  }
+}
+
+.toggle {
+  position: absolute;
+  inset: 0;
+  width: 32px;
+  height: 20px;
+  background-color: $clr-submit-button-default;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: 0.2s;
+  @include respond(small, min) {
+    width: 48px;
+    height: 28px;
+  }
+}
+
+.toggle::before {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: $clr-white;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 4px;
+  transition: 0.2s;
+  @include respond(small, min) {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.mode-toggle input:checked + .toggle::before {
+  transform: translate(12px, -50%);
+  @include respond(small, min) {
+    transform: translate(20px, -50%);
+  }
+}
+
+#sunIcon,
+#moonIcon {
+  display: block;
+  width: 16px;
+  height: 16px;
+  @include respond(small, min) {
+    width: 24px;
+    height: 24px;
+  }
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/main.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Frontend quiz app</title>
+  </head>
+  <body>
+    <div class="site-wrapper">
+      <header>
+        <div id="heading" aria-hidden="true"></div>
+        <div class="mode-toggle">
+          <span class="toggle-label"
+            ><img id="sunIcon" src="./images/icon-sun-dark.svg" alt=""
+          /></span>
+          <label class="switch" for="modeSwitch">
+            <input
+              type="checkbox"
+              id="modeSwitch"
+              role="switch"
+              aria-checked="false"
+              aria-label="Switch between light and dark mode"
+              class="visually-hidden"
+            />
+            <span class="toggle"></span>
+          </label>
+          <span class="toggle-label"
+            ><img id="moonIcon" src="./images/icon-moon-dark.svg" alt="" />
+          </span>
+        </div>
+      </header>
+      <main>
+        <section id="quiz" aria-labelledby="quiz-heading">
+          <div id="quiz-content">
+            <h1 id="quiz-heading">
+              Welcome to the <span>Frontend Quiz!</span>
+            </h1>
+            <p class="welcome-message">Pick a subject to get started.</p>
+          </div>
+          <div id="quiz-options"></div>
+        </section>
+        <section id="quiz-completed" aria-labelledby="quiz-completed-heading">
+          <div class="results-container">
+            <h2 id="quiz-completed-heading">
+              Quiz Completed <span>You scored...</span>
+            </h2>
+            <div class="results">
+              <div class="quiz-score">
+                <div class="results-header">
+                  <div id="results-icon-wrapper" class="quiz-icon-wrapper">
+                    <img id="results-icon" src="" alt="" aria-hidden="true" />
+                  </div>
+                  <h3 id="results-heading"></h3>
+                </div>
+
+                <span id="result"></span>
+                <p id="number-of-questions"></p>
+              </div>
+              <button type="button" id="restart">Play Again</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="./main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+// COLOR PALETTE
+$white: #ffffff;
+$black: #000000;
+$grey500: #626c7f;
+$grey50: #f4f6fa;
+$blue950: #2d3949;
+$blue900: #313e51;
+$blue850: #3b4d66;
+$blue500: #306aff;
+$blue300: #abc1e1;
+$blue100: #edf1f9;
+$blue50: #ebf0ff;
+$green500: #2fd887;
+$green100: #e0fdef;
+$purple600: #a729f5;
+$purple100: #f6e7ff;
+$orange400: #ff7e35;
+$orange50: #fff5ed;
+$red: #ee5454;
+
+// SEMANTIC VALUES
+$clr-error: $red;
+$clr-submit-button-default: $purple600;
+$clr-submit-button-text: $white;
+$clr-lm-body-bg: $grey50;
+$clr-lm-body-text-dark: $blue900;
+$clr-lm-body-text-light: $grey500;
+$clr-lm-container-bg: $white;
+$clr-dm-body-bg: $blue900;
+$clr-dm-body-text-dark: $white;
+$clr-dm-body-text-light: $blue300;
+$clr-dm-container-bg: $blue850;
+$clr-html: $orange50;
+$clr-css: $green100;
+$clr-javascript: $blue50;
+$clr-accessibility: $purple100;
+$clr-correct: $green500;
+$clr-white: $white;
+
+// BOX SHADOW
+$box-shadow-lm: 0 16px 40px 0 hsla(220, 29%, 66%, 0.14);
+$box-shadow-dm: 0 16px 40px 0 hsla(216, 25%, 25%, 0.14);
